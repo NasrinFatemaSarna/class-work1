@@ -1,0 +1,158 @@
+/* Global Base */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* ====== ANIMATION BUTTONS ====== */
+.main-buttons {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 40px;
+  color: #555;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 20px;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 6px 6px 12px #b8b9be, -6px -6px 12px #ffffff;
+}
+
+.btn:hover {
+  transform: translateY(-6px);
+  box-shadow: inset 6px 6px 12px #b8b9be, inset -6px -6px 12px #ffffff;
+}
+
+/* Gradient colors */
+.blue { background: linear-gradient(145deg, #2193b0, #6dd5ed); }
+.purple { background: linear-gradient(145deg, #6a11cb, #2575fc); }
+.cyan { background: linear-gradient(145deg, #00c6ff, #0072ff); }
+.green { background: linear-gradient(145deg, #56ab2f, #a8e063); }
+.pink { background: linear-gradient(145deg, #ff6a88, #ff99ac); }
+.orange { background: linear-gradient(145deg, #ff8008, #ffc837); }
+.violet { background: linear-gradient(145deg, #8e2de2, #4a00e0); }
+.teal { background: linear-gradient(145deg, #1cd8d2, #93edc7); }
+.yellow { background: linear-gradient(145deg, #f7971e, #ffd200); }
+.grey { background: linear-gradient(145deg, #bdc3c7, #2c3e50); }
+.red { background: linear-gradient(145deg, #cb2d3e, #ef473a); }
+.magenta { background: linear-gradient(145deg, #ff00cc, #333399); }
+.lime { background: linear-gradient(145deg, #a8e063, #56ab2f); }
+.indigo { background: linear-gradient(145deg, #3a1c71, #d76d77, #ffaf7b); }
+.coral { background: linear-gradient(145deg, #ff9966, #ff5e62); }
+.sky { background: linear-gradient(145deg, #36d1dc, #5b86e5); }
+.gold { background: linear-gradient(145deg, #f6d365, #fda085); }
+.mint { background: linear-gradient(145deg, #a1ffce, #faffd1); color: #333; }
+.plum { background: linear-gradient(145deg, #667eea, #764ba2); }
+.navy { background: linear-gradient(145deg, #000046, #1cb5e0); }
+
+footer {
+  margin-top: 50px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  color: #555;
+}
+
+/* ====== BRAND BUTTONS ====== */
+.brand-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+  max-width: 1000px;
+  width: 90%;
+}
+
+.brand {
+  text-align: center;
+}
+
+.brand h3 {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.brand-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 22px;
+  margin: 5px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Amazon */
+.amazon { background: #ffca00; color: #222; }
+.amazon:hover { background: #f0b900; }
+.amazon-outline { border: 2px solid #ffca00; background: transparent; color: #333; }
+.amazon-outline:hover { background: #ffca00; color: #000; }
+
+/* TechCrunch */
+.techcrunch { background: #00d26a; color: #fff; }
+.techcrunch:hover { background: #00b85d; }
+
+/* Outline shared */
+.outline { border: 2px solid #000; background: transparent; color: #000; }
+.outline:hover { background: #000; color: #fff; }
+
+/* Product Hunt */
+.producthunt { background: #da552f; color: #fff; }
+.producthunt:hover { background: #b84425; }
+.producthunt-outline { border: 2px solid #da552f; color: #da552f; background: transparent; }
+.producthunt-outline:hover { background: #da552f; color: #fff; }
+
+/* Indie Hackers */
+.indie { background: #ec3750; color: #fff; }
+.indie:hover { background: #c72e43; }
+.indie-outline { border: 2px solid #ec3750; color: #ec3750; background: transparent; }
+.indie-outline:hover { background: #ec3750; color: #fff; }
+
+/* Coffee */
+.coffee { background: #ffdd00; color: #000; }
+.coffee:hover { background: #f5cf00; }
+
+/* HEY */
+.hey { background: #0066ff; color: #fff; }
+.hey:hover { background: #0047b3; }
+
+/* Slack */
+.slack { background: #2eb67d; color: #fff; }
+.slack:hover { background: #259764; }
+.slack-outline { border: 2px solid #2eb67d; color: #2eb67d; background: transparent; }
+.slack-outline:hover { background: #2eb67d; color: #fff; }
+
+/* RemoteOK */
+.remoteok { background: #ff5851; color: #fff; }
+.remoteok:hover { background: #e54b45; }
+.remoteok-outline { border: 2px solid #ff5851; color: #ff5851; background: transparent; }
+.remoteok-outline:hover { background: #ff5851; color: #fff; }

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Menu Designs - Transition, Transform, Box Shadow, Clip Path</title>
+  <style>
+    /* Common Page Style */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f7f7f7;
+      margin: 0;
+      padding: 40px;
+      text-align: center;
+    }
+    h2 {
+      margin-top: 80px;
+      color: #333;
+    }
+    section {
+      margin-bottom: 80px;
+      padding: 20px 0;
+    }
+
+    /* Menu 1 - Transition Underline */
+    .menu1 a {
+      text-decoration: none;
+      margin: 0 20px;
+      color: #333;
+      font-size: 20px;
+      position: relative;
+      transition: color 0.3s;
+    }
+    .menu1 a::after {
+      content: "";
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #ff0066;
+      transition: width 0.3s;
+    }
+    .menu1 a:hover {
+      color: #ff0066;
+    }
+    .menu1 a:hover::after {
+      width: 100%;
+    }
+
+    /* Menu 2 - Transform + Box Shadow */
+    .menu2 a {
+      text-decoration: none;
+      color: white;
+      background: #007bff;
+      padding: 10px 20px;
+      margin: 0 10px;
+      display: inline-block;
+      border-radius: 10px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .menu2 a:hover {
+      transform: scale(1.2);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Menu 3 - Clip Path */
+    .menu3 a {
+      text-decoration: none;
+      padding: 12px 25px;
+      margin: 0 10px;
+      color: white;
+      background: #6a11cb;
+      clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+      transition: background 0.3s, clip-path 0.3s;
+    }
+    .menu3 a:hover {
+      background: #2575fc;
+      clip-path: polygon(0 0, 90% 0, 100% 100%, 10% 100%);
+    }
+
+    /* Menu 4 - Rotate */
+    .menu4 a {
+      text-decoration: none;
+      color: #222;
+      background: #fff;
+      border: 2px solid #222;
+      padding: 10px 20px;
+      margin: 0 15px;
+      display: inline-block;
+      border-radius: 10px;
+      transition: transform 0.5s ease, background 0.5s;
+    }
+    .menu4 a:hover {
+      transform: rotate(10deg) scale(1.1);
+      background: #222;
+      color: white;
+    }
+
+  </style>
+</head>
+<body>
+  <h1>🎨 CSS Menus with Transition, Transform, Shadow & Clip Path</h1>
+
+  <section>
+    <h2>Menu 1: Smooth Underline (Transition)</h2>
+    <nav class="menu1">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </section>
+
+  <section>
+    <h2>Menu 2: Scale & Shadow (Transform + Box Shadow)</h2>
+    <nav class="menu2">
+      <a href="#">Home</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+  </section>
+
+  <section>
+    <h2>Menu 3: Diagonal Cut (Clip Path)</h2>
+    <nav class="menu3">
+      <a href="#">Home</a>
+      <a href="#">Gallery</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </section>
+
+  <section>
+    <h2>Menu 4: Rotating Buttons (Transform + Transition)</h2>
+    <nav class="menu4">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </section>
+
+</body>
+</html>
+
